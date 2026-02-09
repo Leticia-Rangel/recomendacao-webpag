@@ -1,0 +1,194 @@
+{
+  "love": [
+    {
+      "url": "video/love1.mp4",
+      "start": 35.78,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/love1_thumb.jpg"
+    },
+    {
+      "url": "video/love2.mp4",
+      "start": 102.78,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/love2_thumb.jpg"
+    },
+    {
+      "url": "video/love3.mp4",
+      "start": 56.35,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/love3_thumb.jpg"
+    },
+    {
+      "url": "video/love4.mp4",
+      "start": 98.56,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/love4_thumb.jpg"
+    },
+    {
+      "url": "video/love5.mp4",
+      "start": 68.74,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/love5_thumb.jpg"
+    }
+  ],
+  "movie": [
+    {
+      "url": "video/movie1.mp4",
+      "start": 64.33,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/movie1_thumb.jpg"
+    },
+    {
+      "url": "video/movie2.mp4",
+      "start": 89.01,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/movie2_thumb.jpg"
+    },
+    {
+      "url": "video/movie3.mp4",
+      "start": 246.34,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/movie3_thumb.jpg"
+    },
+    {
+      "url": "video/movie4.mp4",
+      "start": 15.05,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/movie4_thumb.jpg"
+    },
+    {
+      "url": "video/movie5.mp4",
+      "start": 531.87,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/movie5_thumb.jpg"
+    }
+  ],
+  "family": [
+    {
+      "url": "video/family1.mp4",
+      "start": 73.79,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/family1_thumb.jpg"
+    },
+    {
+      "url": "video/family2.mp4",
+      "start": 307.02,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/family2_thumb.jpg"
+    },
+    {
+      "url": "video/family3.mp4",
+      "start": 1.85,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/family3_thumb.jpg"
+    },
+    {
+      "url": "video/family4.mp4",
+      "start": 98.35,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/family4_thumb.jpg"
+    },
+    {
+      "url": "video/family5.mp4",
+      "start": 351.92,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/family5_thumb.jpg"
+    }
+  ],
+  "tv_shows": [
+    {
+      "url": "video/tv1.mp4",
+      "start": 92.51,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/tv1_thumb.jpg"
+    },
+    {
+      "url": "video/tv2.mp4",
+      "start": 112.24,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/tv2_thumb.jpg"
+    },
+    {
+      "url": "video/tv3.mp4",
+      "start": 171.29,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/tv3_thumb.jpg"
+    },
+    {
+      "url": "video/tv4.mp4",
+      "start": 227.8,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/tv4_thumb.jpg"
+    },
+    {
+      "url": "video/tv5.mp4",
+      "start": 175.28,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/tv5_thumb.jpg"
+    }
+  ],
+  "music": [
+    {
+      "url": "video/music1.mp4",
+      "start": 116.55,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/music1_thumb.jpg"
+    },
+    {
+      "url": "video/music2.mp4",
+      "start": 81.76,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/music2_thumb.jpg"
+    },
+    {
+      "url": "video/music3.mp4",
+      "start": 66.32,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/music3_thumb.jpg"
+    },
+    {
+      "url": "video/music4.mp4",
+      "start": 230.34,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/music4_thumb.jpg"
+    },
+    {
+      "url": "video/music5.mp4",
+      "start": 72.83,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/music5_thumb.jpg"
+    }
+  ],
+  "people": [
+    {
+      "url": "video/people1.mp4",
+      "start": 203.61,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/people1_thumb.jpg"
+    },
+    {
+      "url": "video/people2.mp4",
+      "start": 8.37,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/people2_thumb.jpg"
+    },
+    {
+      "url": "video/people3.mp4",
+      "start": 835.15,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/people3_thumb.jpg"
+    },
+    {
+      "url": "video/people4.mp4",
+      "start": 11.39,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/people4_thumb.jpg"
+    },
+    {
+      "url": "video/people5.mp4",
+      "start": 768.05,
+      "duration": 30,
+      "thumbnail": "video_corte1/thumbnails/people5_thumb.jpg"
+    }
+  ]
+}
